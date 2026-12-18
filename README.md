@@ -1,39 +1,39 @@
-# Suivi des dérangements
+# Fault tracking
 
-Application web de suivi des dérangements du réseau fibre optique : liaisons backbone, clients FTTH, liaisons en cours de déploiement et coupures fibre.
+Web application to track faults on the fiber optic network: backbone links, FTTH customers, links under deployment and fiber cuts.
 
-Développée par Adel Sidi M'Hamed pour le service Backbone du Département Fibre Optique de RIMATEL, en Mauritanie.
+Developed by Adel Sidi M'Hamed for the Backbone service of the Fiber Optics Department of RIMATEL, Mauritania.
 
-> **Outil interne : le code source n'est pas publié.** Les captures ont été faites avec des données fictives.
+> **Internal tool: the source code is not published.** The screenshots were taken with fictitious data. The interface is in French.
 
-## Aperçu
+## Overview
 
-![Dérangements backbone du jour](captures/01-backbone.png)
-*Rapport du jour : chaque liaison tombée, depuis combien de temps, avec sa zone, son client et sa cause.*
+![Today's backbone faults](captures/01-backbone.png)
+*Daily report: each link that is down, for how long, with its area, customer and cause.*
 
-![Dérangements FTTH du mois](captures/02-ftth.png)
-*Vue mensuelle des dérangements FTTH : nouveaux, rétablis et encore ouverts chaque jour.*
+![FTTH faults for the month](captures/02-ftth.png)
+*Monthly view of FTTH faults: new, restored and still open each day.*
 
-![Liaisons en cours](captures/03-liaisons.png)
-*Liaisons en cours de déploiement, suivies de « Soumis » à « Terminé ».*
+![Links under deployment](captures/03-liaisons.png)
+*Links under deployment, tracked from "Submitted" to "Completed".*
 
-![Coupures fibre](captures/04-coupures.png)
-*Réparation des coupures fibre : tranchée, tirage, joints, pertes mesurées et responsables.*
+![Fiber cuts](captures/04-coupures.png)
+*Fiber cut repairs: trenching, cable pulling, splices, measured losses and people in charge.*
 
-![Statistiques](captures/05-statistiques.png)
-*Statistiques : dérangements par semaine et par cabinet, délai moyen de rétablissement.*
+![Statistics](captures/05-statistiques.png)
+*Statistics: faults per week and per cabinet, average restoration time.*
 
-## Fonctionnalités
+## Features
 
-- **Dérangements backbone et FTTH** : ouverture, passage de DOWN à UP, durée de la coupure. Un dérangement non rétabli est reporté sur les jours suivants.
-- **Vues jour et mois**, filtres sur tous les champs et export Excel.
-- **Rapport pour le groupe WhatsApp** de l'équipe : texte prêt à copier ou image générée.
-- **Liaisons en cours** : étapes génie civil, raccordement et mise en service.
-- **Coupures fibre** : avancement de la tranchée et du tirage, chambres avec photos, joints, pertes en dB.
-- **Analyse** : clients tombés plusieurs fois, statistiques par semaine et par cabinet.
-- **Comptes individuels** et journal de toutes les modifications.
-- Sauvegarde et restauration des données en JSON.
+- **Backbone and FTTH faults**: opening, change from DOWN to UP, outage duration. A fault that is not restored is carried over to the following days.
+- **Daily and monthly views**, filters on every field and Excel export.
+- **Report for the team's WhatsApp group**: ready-to-copy text or a generated image.
+- **Links under deployment**: civil works, connection and commissioning stages.
+- **Fiber cuts**: trenching and cable-pulling progress, manholes with photos, splices, losses in dB.
+- **Analysis**: customers who went down several times, statistics per week and per cabinet.
+- **Individual accounts** and a log of every change.
+- Data backup and restore in JSON.
 
 ## Technologies
 
-Python (Flask) et SQLite pour le serveur, HTML, CSS et JavaScript sans framework pour l'interface. L'application tourne sur un PC du service ou en ligne sur PythonAnywhere.
+Python (Flask) and SQLite on the server; HTML, CSS and JavaScript without a framework for the interface. The application runs on a PC in the service or online on PythonAnywhere.
